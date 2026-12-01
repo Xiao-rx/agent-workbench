@@ -17,8 +17,8 @@
         "trust_level": "high",
         "adoption_hypothesis": "morluto/rea is likely gaining attention because it combines AI/agent positioning, TypeScript ecosystem fit, clear topic packaging.",
         "evidence": [
-          "483590 stars",
-          "117303 forks corroborate reuse",
+          "485493 stars",
+          "117671 forks corroborate reuse",
           "MIT license",
           "recent push activity"
         ],
@@ -37,8 +37,8 @@
         "trust_level": "high",
         "adoption_hypothesis": "mattpocock/skills is likely gaining attention because it combines Shell ecosystem fit.",
         "evidence": [
-          "335713 stars",
-          "28270 forks corroborate reuse",
+          "336774 stars",
+          "28383 forks corroborate reuse",
           "MIT license",
           "recent push activity"
         ],
@@ -53,13 +53,14 @@
       },
       {
         "full_name": "affaan-m/ECC",
-        "trust_score": 89,
+        "trust_score": 99,
         "trust_level": "high",
         "adoption_hypothesis": "affaan-m/ECC is likely gaining attention because it combines AI/agent positioning, JavaScript ecosystem fit, clear topic packaging.",
         "evidence": [
-          "313103 stars",
-          "45975 forks corroborate reuse",
-          "MIT license"
+          "314051 stars",
+          "46094 forks corroborate reuse",
+          "MIT license",
+          "recent push activity"
         ],
         "emulate": [
           "Use a concrete one-sentence value proposition.",
@@ -76,8 +77,8 @@
         "trust_level": "high",
         "adoption_hypothesis": "deepseek-ai/deepseek-harness is likely gaining attention because it combines TypeScript ecosystem fit, clear topic packaging.",
         "evidence": [
-          "288880 stars",
-          "36127 forks corroborate reuse",
+          "289540 stars",
+          "36255 forks corroborate reuse",
           "MIT license",
           "0 open issues",
           "recent push activity"
@@ -97,8 +98,8 @@
         "trust_level": "medium",
         "adoption_hypothesis": "multica-ai/andrej-karpathy-skills is likely gaining attention because it combines AI/agent positioning.",
         "evidence": [
-          "237215 stars",
-          "23566 forks corroborate reuse",
+          "237670 stars",
+          "23602 forks corroborate reuse",
           "unclear license"
         ],
         "emulate": [
@@ -143,15 +144,19 @@
     "topics": [
       [
         "claude-code",
-        6
+        7
       ],
       [
         "ai-agents",
-        5
+        6
       ],
       [
         "llm",
         4
+      ],
+      [
+        "agent-skills",
+        3
       ],
       [
         "mcp",
@@ -166,8 +171,8 @@
         3
       ],
       [
-        "agent-skills",
-        2
+        "codex",
+        3
       ],
       [
         "ai",
@@ -184,16 +189,12 @@
       [
         "prompt-engineering",
         2
-      ],
-      [
-        "codex",
-        2
       ]
     ],
     "description_terms": [
       [
         "agent",
-        3
+        4
       ],
       [
         "local",
@@ -238,19 +239,19 @@
   "backlog": [
     {
       "title": "Ship a one-command demo loop",
-      "rationale": "topic:claude-code (6) is the strongest analysis signal, so the first success path should make that value obvious.",
+      "rationale": "topic:claude-code (7) is the strongest analysis signal, so the first success path should make that value obvious.",
       "impact": "high",
       "effort": "medium",
       "verification": "A fresh clone can run the demo command and produce a report without secrets.",
-      "signal": "topic:claude-code (6)"
+      "signal": "topic:claude-code (7)"
     },
     {
       "title": "Publish daily trend evidence",
-      "rationale": "The roadmap should show how current topic:claude-code (6) evidence changes recommendations over time.",
+      "rationale": "The roadmap should show how current topic:claude-code (7) evidence changes recommendations over time.",
       "impact": "high",
       "effort": "low",
       "verification": "A scheduled run updates a snapshot, star history, and daily brief.",
-      "signal": "topic:claude-code (6)"
+      "signal": "topic:claude-code (7)"
     },
     {
       "title": "Keep credentials optional and documented",
@@ -304,7 +305,7 @@
     "repo": "Xiao-rx/agent-workbench",
     "current_stars": 0,
     "star_delta": 0,
-    "samples_seen": 243,
+    "samples_seen": 244,
     "git_status": "## main...origin/main\n M data/snapshots/trend-product-live.json\n M data/star_history/Xiao-rx__agent-workbench.jsonl",
     "recommendation": "Commit small, explainable improvements and watch the next star sample for response.",
     "recent_change": "Update daily trend brief",
