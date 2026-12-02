@@ -17,8 +17,8 @@
         "trust_level": "high",
         "adoption_hypothesis": "morluto/rea is likely gaining attention because it combines AI/agent positioning, TypeScript ecosystem fit, clear topic packaging.",
         "evidence": [
-          "485493 stars",
-          "117671 forks corroborate reuse",
+          "487100 stars",
+          "117922 forks corroborate reuse",
           "MIT license",
           "recent push activity"
         ],
@@ -37,8 +37,8 @@
         "trust_level": "high",
         "adoption_hypothesis": "mattpocock/skills is likely gaining attention because it combines Shell ecosystem fit.",
         "evidence": [
-          "336774 stars",
-          "28383 forks corroborate reuse",
+          "337760 stars",
+          "28475 forks corroborate reuse",
           "MIT license",
           "recent push activity"
         ],
@@ -57,8 +57,8 @@
         "trust_level": "high",
         "adoption_hypothesis": "affaan-m/ECC is likely gaining attention because it combines AI/agent positioning, JavaScript ecosystem fit, clear topic packaging.",
         "evidence": [
-          "314051 stars",
-          "46094 forks corroborate reuse",
+          "315154 stars",
+          "46202 forks corroborate reuse",
           "MIT license",
           "recent push activity"
         ],
@@ -73,15 +73,14 @@
       },
       {
         "full_name": "deepseek-ai/deepseek-harness",
-        "trust_score": 100,
+        "trust_score": 92,
         "trust_level": "high",
         "adoption_hypothesis": "deepseek-ai/deepseek-harness is likely gaining attention because it combines TypeScript ecosystem fit, clear topic packaging.",
         "evidence": [
-          "289540 stars",
-          "36255 forks corroborate reuse",
+          "290108 stars",
+          "36353 forks corroborate reuse",
           "MIT license",
-          "0 open issues",
-          "recent push activity"
+          "0 open issues"
         ],
         "emulate": [
           "Use a concrete one-sentence value proposition.",
@@ -98,8 +97,8 @@
         "trust_level": "medium",
         "adoption_hypothesis": "multica-ai/andrej-karpathy-skills is likely gaining attention because it combines AI/agent positioning.",
         "evidence": [
-          "237670 stars",
-          "23602 forks corroborate reuse",
+          "238038 stars",
+          "23633 forks corroborate reuse",
           "unclear license"
         ],
         "emulate": [
@@ -118,7 +117,7 @@
       ],
       [
         "JavaScript",
-        2
+        3
       ],
       [
         "Unknown",
@@ -135,10 +134,6 @@
       [
         "Python",
         1
-      ],
-      [
-        "Go",
-        1
       ]
     ],
     "topics": [
@@ -148,22 +143,18 @@
       ],
       [
         "ai-agents",
-        6
-      ],
-      [
-        "llm",
-        4
+        7
       ],
       [
         "agent-skills",
-        3
+        4
+      ],
+      [
+        "codex",
+        4
       ],
       [
         "mcp",
-        3
-      ],
-      [
-        "claude",
         3
       ],
       [
@@ -171,33 +162,37 @@
         3
       ],
       [
-        "codex",
+        "llm",
         3
-      ],
-      [
-        "ai",
-        2
       ],
       [
         "dsh-plugin",
         2
       ],
       [
-        "anthropic",
+        "claude",
         2
       ],
       [
-        "prompt-engineering",
+        "cursor",
+        2
+      ],
+      [
+        "openclaw",
+        2
+      ],
+      [
+        "design-system",
         2
       ]
     ],
     "description_terms": [
       [
         "agent",
-        4
+        5
       ],
       [
-        "local",
+        "ai",
         2
       ],
       [
@@ -209,10 +204,6 @@
         1
       ],
       [
-        "ai",
-        1
-      ],
-      [
         "dev",
         1
       ],
@@ -221,16 +212,16 @@
         1
       ],
       [
-        "ui",
+        "local",
         1
       ],
       [
-        "tool",
+        "ui",
         1
       ]
     ],
     "reasons": [
-      "Topic clustering is strong around claude-code, ai-agents, llm, which makes the value proposition easy to search and share.",
+      "Topic clustering is strong around claude-code, ai-agents, agent-skills, which makes the value proposition easy to search and share.",
       "TypeScript leads the language mix, so examples and packaging should respect that ecosystem.",
       "AI and agent language is still a strong discovery hook when paired with a concrete workflow.",
       "Developer automation projects benefit from short setup, visible output, and repeatable commands."
@@ -305,7 +296,7 @@
     "repo": "Xiao-rx/agent-workbench",
     "current_stars": 0,
     "star_delta": 0,
-    "samples_seen": 244,
+    "samples_seen": 245,
     "git_status": "## main...origin/main\n M data/snapshots/trend-product-live.json\n M data/star_history/Xiao-rx__agent-workbench.jsonl",
     "recommendation": "Commit small, explainable improvements and watch the next star sample for response.",
     "recent_change": "Update daily trend brief",
