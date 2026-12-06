@@ -17,8 +17,8 @@
         "trust_level": "high",
         "adoption_hypothesis": "morluto/rea is likely gaining attention because it combines AI/agent positioning, TypeScript ecosystem fit, clear topic packaging.",
         "evidence": [
-          "489714 stars",
-          "118338 forks corroborate reuse",
+          "490619 stars",
+          "118504 forks corroborate reuse",
           "MIT license",
           "recent push activity"
         ],
@@ -37,8 +37,8 @@
         "trust_level": "high",
         "adoption_hypothesis": "mattpocock/skills is likely gaining attention because it combines Shell ecosystem fit.",
         "evidence": [
-          "339692 stars",
-          "28728 forks corroborate reuse",
+          "340602 stars",
+          "28903 forks corroborate reuse",
           "MIT license",
           "recent push activity"
         ],
@@ -57,8 +57,8 @@
         "trust_level": "high",
         "adoption_hypothesis": "affaan-m/ECC is likely gaining attention because it combines AI/agent positioning, JavaScript ecosystem fit, clear topic packaging.",
         "evidence": [
-          "316656 stars",
-          "46372 forks corroborate reuse",
+          "317209 stars",
+          "46466 forks corroborate reuse",
           "MIT license"
         ],
         "emulate": [
@@ -72,14 +72,15 @@
       },
       {
         "full_name": "deepseek-ai/deepseek-harness",
-        "trust_score": 92,
+        "trust_score": 100,
         "trust_level": "high",
         "adoption_hypothesis": "deepseek-ai/deepseek-harness is likely gaining attention because it combines TypeScript ecosystem fit, clear topic packaging.",
         "evidence": [
-          "291025 stars",
-          "36512 forks corroborate reuse",
+          "291320 stars",
+          "36565 forks corroborate reuse",
           "MIT license",
-          "0 open issues"
+          "0 open issues",
+          "recent push activity"
         ],
         "emulate": [
           "Use a concrete one-sentence value proposition.",
@@ -96,8 +97,8 @@
         "trust_level": "medium",
         "adoption_hypothesis": "multica-ai/andrej-karpathy-skills is likely gaining attention because it combines AI/agent positioning.",
         "evidence": [
-          "238586 stars",
-          "23696 forks corroborate reuse",
+          "238802 stars",
+          "23713 forks corroborate reuse",
           "unclear license"
         ],
         "emulate": [
@@ -173,11 +174,11 @@
         2
       ],
       [
-        "cursor",
+        "openclaw",
         2
       ],
       [
-        "openclaw",
+        "cursor",
         2
       ],
       [
@@ -295,7 +296,7 @@
     "repo": "Xiao-rx/agent-workbench",
     "current_stars": 0,
     "star_delta": 0,
-    "samples_seen": 248,
+    "samples_seen": 249,
     "git_status": "## main...origin/main\n M data/snapshots/trend-product-live.json\n M data/star_history/Xiao-rx__agent-workbench.jsonl",
     "recommendation": "Commit small, explainable improvements and watch the next star sample for response.",
     "recent_change": "Update daily trend brief",
