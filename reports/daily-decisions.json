@@ -17,8 +17,8 @@
         "trust_level": "high",
         "adoption_hypothesis": "morluto/rea is likely gaining attention because it combines AI/agent positioning, TypeScript ecosystem fit, clear topic packaging.",
         "evidence": [
-          "495259 stars",
-          "119209 forks corroborate reuse",
+          "496254 stars",
+          "119379 forks corroborate reuse",
           "MIT license",
           "recent push activity"
         ],
@@ -37,8 +37,8 @@
         "trust_level": "high",
         "adoption_hypothesis": "mattpocock/skills is likely gaining attention because it combines Shell ecosystem fit.",
         "evidence": [
-          "344025 stars",
-          "29218 forks corroborate reuse",
+          "344761 stars",
+          "29301 forks corroborate reuse",
           "MIT license",
           "recent push activity"
         ],
@@ -57,8 +57,8 @@
         "trust_level": "high",
         "adoption_hypothesis": "affaan-m/ECC is likely gaining attention because it combines AI/agent positioning, JavaScript ecosystem fit, clear topic packaging.",
         "evidence": [
-          "320550 stars",
-          "46953 forks corroborate reuse",
+          "321104 stars",
+          "47032 forks corroborate reuse",
           "MIT license",
           "recent push activity"
         ],
@@ -77,8 +77,8 @@
         "trust_level": "high",
         "adoption_hypothesis": "deepseek-ai/deepseek-harness is likely gaining attention because it combines TypeScript ecosystem fit, clear topic packaging.",
         "evidence": [
-          "292959 stars",
-          "36830 forks corroborate reuse",
+          "293413 stars",
+          "36903 forks corroborate reuse",
           "MIT license",
           "0 open issues"
         ],
@@ -97,8 +97,8 @@
         "trust_level": "medium",
         "adoption_hypothesis": "multica-ai/andrej-karpathy-skills is likely gaining attention because it combines AI/agent positioning.",
         "evidence": [
-          "239814 stars",
-          "23817 forks corroborate reuse",
+          "240016 stars",
+          "23837 forks corroborate reuse",
           "unclear license"
         ],
         "emulate": [
@@ -296,7 +296,7 @@
     "repo": "Xiao-rx/agent-workbench",
     "current_stars": 0,
     "star_delta": 0,
-    "samples_seen": 253,
+    "samples_seen": 254,
     "git_status": "## main...origin/main\n M data/snapshots/trend-product-live.json\n M data/star_history/Xiao-rx__agent-workbench.jsonl",
     "recommendation": "Commit small, explainable improvements and watch the next star sample for response.",
     "recent_change": "Update daily trend brief",
