@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T02:28:56Z",
+  "generated_at": "2026-12-20T02:09:40Z",
   "since": "2026-01-01",
   "query": "created:>=2026-01-01 stars:>=50 archived:false fork:false",
   "repos": [
@@ -7,9 +7,9 @@
       "full_name": "morluto/rea",
       "html_url": "https://github.com/morluto/rea",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "stars": 504027,
-      "forks": 120556,
-      "open_issues": 1073,
+      "stars": 504851,
+      "forks": 120684,
+      "open_issues": 1131,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -34,8 +34,8 @@
         "typescript"
       ],
       "created_at": "2026-04-14T00:51:32Z",
-      "updated_at": "2026-12-19T02:27:30Z",
-      "pushed_at": "2026-12-19T02:28:53Z",
+      "updated_at": "2026-12-20T02:07:03Z",
+      "pushed_at": "2026-12-19T20:33:46Z",
       "owner_type": "User",
       "license_name": "MIT"
     },
@@ -43,14 +43,14 @@
       "full_name": "mattpocock/skills",
       "html_url": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "stars": 352104,
-      "forks": 29851,
-      "open_issues": 229,
+      "stars": 353098,
+      "forks": 29931,
+      "open_issues": 230,
       "language": "Shell",
       "topics": [],
       "created_at": "2026-02-03T11:15:53Z",
-      "updated_at": "2026-12-19T02:28:38Z",
-      "pushed_at": "2026-12-18T14:01:40Z",
+      "updated_at": "2026-12-20T02:08:28Z",
+      "pushed_at": "2026-12-19T13:36:11Z",
       "owner_type": "User",
       "license_name": "MIT"
     },
@@ -58,9 +58,9 @@
       "full_name": "affaan-m/ECC",
       "html_url": "https://github.com/affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "stars": 324736,
-      "forks": 47481,
-      "open_issues": 197,
+      "stars": 325182,
+      "forks": 47553,
+      "open_issues": 205,
       "language": "JavaScript",
       "topics": [
         "ai-agents",
@@ -73,8 +73,8 @@
         "productivity"
       ],
       "created_at": "2026-01-18T00:51:51Z",
-      "updated_at": "2026-12-19T02:25:28Z",
-      "pushed_at": "2026-12-18T17:17:26Z",
+      "updated_at": "2026-12-20T02:07:07Z",
+      "pushed_at": "2026-12-19T10:14:38Z",
       "owner_type": "User",
       "license_name": "MIT"
     },
@@ -82,8 +82,8 @@
       "full_name": "deepseek-ai/deepseek-harness",
       "html_url": "https://github.com/deepseek-ai/deepseek-harness",
       "description": "DeepSeek Harness: Everything is a Plugin.",
-      "stars": 297260,
-      "forks": 37416,
+      "stars": 297629,
+      "forks": 37476,
       "open_issues": 0,
       "language": "TypeScript",
       "topics": [
@@ -93,7 +93,7 @@
         "dsh-plugin"
       ],
       "created_at": "2026-08-13T11:56:32Z",
-      "updated_at": "2026-12-19T02:28:15Z",
+      "updated_at": "2026-12-20T02:01:33Z",
       "pushed_at": "2026-12-17T11:51:47Z",
       "owner_type": "Organization",
       "license_name": "MIT"
@@ -102,13 +102,13 @@
       "full_name": "multica-ai/andrej-karpathy-skills",
       "html_url": "https://github.com/multica-ai/andrej-karpathy-skills",
       "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
-      "stars": 241918,
-      "forks": 24081,
+      "stars": 242077,
+      "forks": 24095,
       "open_issues": 142,
       "language": null,
       "topics": [],
       "created_at": "2026-01-27T03:53:13Z",
-      "updated_at": "2026-12-19T02:18:29Z",
+      "updated_at": "2026-12-20T02:09:22Z",
       "pushed_at": "2026-04-20T10:05:04Z",
       "owner_type": "Organization",
       "license_name": null
@@ -117,9 +117,9 @@
       "full_name": "DietrichGebert/ponytail",
       "html_url": "https://github.com/DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 216067,
-      "forks": 12699,
-      "open_issues": 428,
+      "stars": 216674,
+      "forks": 12750,
+      "open_issues": 445,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -134,7 +134,7 @@
         "yagni"
       ],
       "created_at": "2026-06-12T00:52:37Z",
-      "updated_at": "2026-12-19T02:26:13Z",
+      "updated_at": "2026-12-20T02:09:21Z",
       "pushed_at": "2026-12-14T17:44:57Z",
       "owner_type": "User",
       "license_name": "MIT"
@@ -143,9 +143,9 @@
       "full_name": "stablyai/orca",
       "html_url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "stars": 194603,
-      "forks": 12580,
-      "open_issues": 14404,
+      "stars": 196818,
+      "forks": 12744,
+      "open_issues": 14802,
       "language": "TypeScript",
       "topics": [
         "ade",
@@ -170,8 +170,8 @@
         "yc-backed"
       ],
       "created_at": "2026-03-17T03:28:57Z",
-      "updated_at": "2026-12-19T02:28:29Z",
-      "pushed_at": "2026-12-19T02:25:35Z",
+      "updated_at": "2026-12-20T02:08:48Z",
+      "pushed_at": "2026-12-20T02:08:29Z",
       "owner_type": "Organization",
       "license_name": "MIT"
     },
@@ -179,14 +179,14 @@
       "full_name": "ultraworkers/claw-code",
       "html_url": "https://github.com/ultraworkers/claw-code",
       "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
-      "stars": 194315,
-      "forks": 106586,
-      "open_issues": 2,
+      "stars": 194287,
+      "forks": 106568,
+      "open_issues": 1,
       "language": "Rust",
       "topics": [],
       "created_at": "2026-03-31T08:58:08Z",
-      "updated_at": "2026-12-19T02:20:38Z",
-      "pushed_at": "2026-12-19T02:08:44Z",
+      "updated_at": "2026-12-20T01:58:57Z",
+      "pushed_at": "2026-12-20T01:40:13Z",
       "owner_type": "Organization",
       "license_name": "MIT"
     },
@@ -194,9 +194,9 @@
       "full_name": "Graphify-Labs/graphify",
       "html_url": "https://github.com/Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-      "stars": 162486,
-      "forks": 15700,
-      "open_issues": 2034,
+      "stars": 162860,
+      "forks": 15750,
+      "open_issues": 2048,
       "language": "Python",
       "topics": [
         "ai-agents",
@@ -221,7 +221,7 @@
         "tree-sitter"
       ],
       "created_at": "2026-04-03T15:49:07Z",
-      "updated_at": "2026-12-19T02:26:28Z",
+      "updated_at": "2026-12-20T02:03:15Z",
       "pushed_at": "2026-12-18T09:30:57Z",
       "owner_type": "Organization",
       "license_name": "Apache-2.0"
@@ -230,9 +230,9 @@
       "full_name": "garrytan/gstack",
       "html_url": "https://github.com/garrytan/gstack",
       "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-      "stars": 144875,
-      "forks": 21472,
-      "open_issues": 60,
+      "stars": 145020,
+      "forks": 21471,
+      "open_issues": 67,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -242,8 +242,8 @@
         "codex"
       ],
       "created_at": "2026-03-11T21:22:45Z",
-      "updated_at": "2026-12-19T02:16:09Z",
-      "pushed_at": "2026-12-19T02:00:08Z",
+      "updated_at": "2026-12-20T01:47:14Z",
+      "pushed_at": "2026-12-20T02:08:41Z",
       "owner_type": "User",
       "license_name": "MIT"
     },
@@ -251,9 +251,9 @@
       "full_name": "VoltAgent/awesome-design-md",
       "html_url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "stars": 142510,
-      "forks": 15380,
-      "open_issues": 310,
+      "stars": 142903,
+      "forks": 15400,
+      "open_issues": 312,
       "language": null,
       "topics": [
         "awesome-list",
@@ -267,7 +267,7 @@
         "vibecoding"
       ],
       "created_at": "2026-03-31T16:37:01Z",
-      "updated_at": "2026-12-19T02:28:10Z",
+      "updated_at": "2026-12-20T02:09:11Z",
       "pushed_at": "2026-12-11T11:18:58Z",
       "owner_type": "Organization",
       "license_name": "MIT"
@@ -276,9 +276,9 @@
       "full_name": "Leonxlnx/taste-skill",
       "html_url": "https://github.com/Leonxlnx/taste-skill",
       "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-      "stars": 131041,
-      "forks": 8896,
-      "open_issues": 32,
+      "stars": 131386,
+      "forks": 8927,
+      "open_issues": 36,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -294,8 +294,8 @@
         "web-design"
       ],
       "created_at": "2026-02-19T21:44:05Z",
-      "updated_at": "2026-12-19T02:22:29Z",
-      "pushed_at": "2026-12-19T02:22:35Z",
+      "updated_at": "2026-12-20T01:57:26Z",
+      "pushed_at": "2026-12-20T02:08:27Z",
       "owner_type": "User",
       "license_name": "MIT"
     }
