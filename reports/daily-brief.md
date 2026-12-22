@@ -1,6 +1,6 @@
 # GitHub Trend Lab Daily Brief
 
-Generated: 2026\-12\-21T02:28:12Z
+Generated: 2026\-12\-22T04:03:47Z
 Search window: repositories created since 2026\-01\-01
 Query: `created:>=2026-01-01 stars:>=50 archived:false fork:false`
 
@@ -9,16 +9,16 @@ Query: `created:>=2026-01-01 stars:>=50 archived:false fork:false`
 12 learning candidates analyzed since 2026\-01\-01; 0 risky repositories excluded; top signal is topic:claude\-code\.
 
 Observed top repositories:
-- [morluto/rea](https://github.com/morluto/rea) - 505721 stars - Reverse engineer anything, Reimagine everything\. RE anything from app behavior down to native binaries\. Discord: https://discord\.gg/reatools
-- [mattpocock/skills](https://github.com/mattpocock/skills) - 353907 stars - Skills for Real Engineers\. Straight from my \.agents directory\.
-- [affaan\-m/ECC](https://github.com/affaan-m/ECC) - 325804 stars - The agent harness performance optimization system\. Skills, instincts, memory, security, and research\-first development for Claude Code, Codex, Opencode, Cursor and beyond\.
-- [deepseek\-ai/deepseek\-harness](https://github.com/deepseek-ai/deepseek-harness) - 298010 stars - DeepSeek Harness: Everything is a Plugin\.
-- [multica\-ai/andrej\-karpathy\-skills](https://github.com/multica-ai/andrej-karpathy-skills) - 242239 stars - A single CLAUDE\.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls\.
-- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) - 217241 stars - Makes your AI agent think like the laziest senior dev in the room\. The best code is the code you never wrote\.
-- [stablyai/orca](https://github.com/stablyai/orca) - 199291 stars - Orca lets you run a fleet of bots with your own subscription \(e\.g\. Claude Code, Grok, Agy, Codex\)\. Available on desktop, mobile and remote runtime\.
-- [ultraworkers/claw\-code](https://github.com/ultraworkers/claw-code) - 194250 stars - An agent\-managed museum exhibit, built in Rust with Gajae\-Code / LazyCodex — developed and maintained with no human intervention\.
-- [Graphify\-Labs/graphify](https://github.com/Graphify-Labs/graphify) - 163253 stars - Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph\. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store\.
-- [garrytan/gstack](https://github.com/garrytan/gstack) - 145158 stars - Ship agent\-written code you can trust: review, QA, a destructive\-command guard and PRs that carry their own evidence, for Claude Code and other coding agents\.
+- [morluto/rea](https://github.com/morluto/rea) - 506955 stars - Reverse engineer anything, Reimagine everything\. RE anything from app behavior down to native binaries\. Discord: https://discord\.gg/reatools
+- [mattpocock/skills](https://github.com/mattpocock/skills) - 354785 stars - Skills for Real Engineers\. Straight from my \.agents directory\.
+- [affaan\-m/ECC](https://github.com/affaan-m/ECC) - 326391 stars - The agent harness performance optimization system\. Skills, instincts, memory, security, and research\-first development for Claude Code, Codex, Opencode, Cursor and beyond\.
+- [deepseek\-ai/deepseek\-harness](https://github.com/deepseek-ai/deepseek-harness) - 298449 stars - DeepSeek Harness: Everything is a Plugin\.
+- [multica\-ai/andrej\-karpathy\-skills](https://github.com/multica-ai/andrej-karpathy-skills) - 242489 stars - A single CLAUDE\.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls\.
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) - 217861 stars - Makes your AI agent think like the laziest senior dev in the room\. The best code is the code you never wrote\.
+- [stablyai/orca](https://github.com/stablyai/orca) - 202655 stars - Orca lets you run a fleet of bots with your own subscription \(e\.g\. Claude Code, Grok, Agy, Codex\)\. Available on desktop, mobile and remote runtime\.
+- [ultraworkers/claw\-code](https://github.com/ultraworkers/claw-code) - 194199 stars - An agent\-managed museum exhibit, built in Rust with Gajae\-Code / LazyCodex — developed and maintained with no human intervention\.
+- [Graphify\-Labs/graphify](https://github.com/Graphify-Labs/graphify) - 163657 stars - Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph\. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store\.
+- [garrytan/gstack](https://github.com/garrytan/gstack) - 145310 stars - Ship agent\-written code you can trust: review, QA, a destructive\-command guard and PRs that carry their own evidence, for Claude Code and other coding agents\.
 
 Learning candidate leaders:
 - morluto/rea
@@ -37,82 +37,83 @@ Per-repository lessons:
 - morluto/rea
   - Trust: high (100/100)
   - Why popular: morluto/rea is likely gaining attention because it combines AI/agent positioning, TypeScript ecosystem fit, clear topic packaging\.
-  - Evidence: 505721 stars; 120802 forks corroborate reuse; MIT license; recent push activity
+  - Evidence: 506955 stars; 120933 forks corroborate reuse; MIT license; recent push activity
   - Emulate: Use a concrete one\-sentence value proposition\.; Keep license and reuse rights explicit\.; Show active maintenance through recent commits\.
   - Avoid: Avoid copying surface topics without reproducing the proof path\.
 - mattpocock/skills
   - Trust: high (93/100)
   - Why popular: mattpocock/skills is likely gaining attention because it combines Shell ecosystem fit\.
-  - Evidence: 353907 stars; 29994 forks corroborate reuse; MIT license; recent push activity
+  - Evidence: 354785 stars; 30039 forks corroborate reuse; MIT license; recent push activity
   - Emulate: Use a concrete one\-sentence value proposition\.; Keep license and reuse rights explicit\.; Show active maintenance through recent commits\.
   - Avoid: Avoid copying surface topics without reproducing the proof path\.
 - affaan\-m/ECC
   - Trust: high (99/100)
   - Why popular: affaan\-m/ECC is likely gaining attention because it combines AI/agent positioning, JavaScript ecosystem fit, clear topic packaging\.
-  - Evidence: 325804 stars; 47618 forks corroborate reuse; MIT license; recent push activity
+  - Evidence: 326391 stars; 47663 forks corroborate reuse; MIT license; recent push activity
   - Emulate: Use a concrete one\-sentence value proposition\.; Keep license and reuse rights explicit\.; Show active maintenance through recent commits\.
   - Avoid: Avoid copying surface topics without reproducing the proof path\.
 - deepseek\-ai/deepseek\-harness
   - Trust: high (92/100)
   - Why popular: deepseek\-ai/deepseek\-harness is likely gaining attention because it combines TypeScript ecosystem fit, clear topic packaging\.
-  - Evidence: 298010 stars; 37548 forks corroborate reuse; MIT license; 0 open issues
+  - Evidence: 298449 stars; 37614 forks corroborate reuse; MIT license; 0 open issues
   - Emulate: Use a concrete one\-sentence value proposition\.; Keep license and reuse rights explicit\.; Show active maintenance through recent commits\.
   - Avoid: Avoid copying surface topics without reproducing the proof path\.
 - multica\-ai/andrej\-karpathy\-skills
   - Trust: medium (69/100)
   - Why popular: multica\-ai/andrej\-karpathy\-skills is likely gaining attention because it combines AI/agent positioning\.
-  - Evidence: 242239 stars; 24108 forks corroborate reuse; unclear license
+  - Evidence: 242489 stars; 24141 forks corroborate reuse; unclear license
   - Emulate: Use a concrete one\-sentence value proposition\.; Show active maintenance through recent commits\.
   - Avoid: Avoid copying surface topics without reproducing the proof path\.
 
 Top languages:
 - TypeScript: 4
-- JavaScript: 3
+- JavaScript: 2
 - Unknown: 2
+- Python: 2
 - Shell: 1
 - Rust: 1
-- Python: 1
 
 Top topics:
-- claude\-code: 7
-- ai\-agents: 7
-- agent\-skills: 4
-- codex: 4
+- claude\-code: 6
+- ai\-agents: 6
+- agent\-skills: 3
 - mcp: 3
 - developer\-tools: 3
 - llm: 3
+- codex: 3
+- ai: 2
 - dsh\-plugin: 2
 - claude: 2
 - openclaw: 2
-- cursor: 2
-- design\-system: 2
+- android: 1
 
 Description terms:
-- agent: 5
-- ai: 2
+- agent: 4
+- local: 2
 - app: 1
 - llm: 1
+- ai: 1
 - dev: 1
 - cli: 1
-- local: 1
 - ui: 1
+- open: 1
 
 ## Builder Strategist
 
 ### Ship a one\-command demo loop
 
-- Rationale: topic:claude\-code \(7\) is the strongest analysis signal, so the first success path should make that value obvious\.
+- Rationale: topic:claude\-code \(6\) is the strongest analysis signal, so the first success path should make that value obvious\.
 - Impact: high
 - Effort: medium
-- Signal: topic:claude\-code \(7\)
+- Signal: topic:claude\-code \(6\)
 - Verification: A fresh clone can run the demo command and produce a report without secrets\.
 
 ### Publish daily trend evidence
 
-- Rationale: The roadmap should show how current topic:claude\-code \(7\) evidence changes recommendations over time\.
+- Rationale: The roadmap should show how current topic:claude\-code \(6\) evidence changes recommendations over time\.
 - Impact: high
 - Effort: low
-- Signal: topic:claude\-code \(7\)
+- Signal: topic:claude\-code \(6\)
 - Verification: A scheduled run updates a snapshot, star history, and daily brief\.
 
 ### Keep credentials optional and documented
@@ -173,7 +174,7 @@ Description terms:
 - Stars: 0
 - Forks: 0
 - Open issues: 0
-- Sampled at: 2026\-12\-21T02:28:12Z
+- Sampled at: 2026\-12\-22T04:03:47Z
 
 ## Feedback Loop Evidence
 
@@ -185,7 +186,7 @@ Description terms:
 - Repository: Xiao\-rx/agent\-workbench
 - Current stars: 0
 - Star delta in local history: 0
-- Samples seen: 264
+- Samples seen: 265
 - Recommendation: Commit small, explainable improvements and watch the next star sample for response\.
 
 Git status:
