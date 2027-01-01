@@ -1,119 +1,74 @@
 # GitHub Trend Lab Daily Brief
 
-Generated: 2026\-12\-31T03:47:53Z
-Search window: repositories created since 2026\-01\-01
-Query: `created:>=2026-01-01 stars:>=50 archived:false fork:false`
+Generated: 2027\-01\-01T03:55:33Z
+Search window: repositories created since 2027\-01\-01
+Query: `created:>=2027-01-01 stars:>=50 archived:false fork:false`
 
 ## Hotness Analyst
 
-12 learning candidates analyzed since 2026\-01\-01; 0 risky repositories excluded; top signal is topic:claude\-code\.
+2 learning candidates analyzed since 2027\-01\-01; 1 risky repositories excluded; top signal is topic:blood\.
 
 Observed top repositories:
-- [morluto/rea](https://github.com/morluto/rea) - 517380 stars - Reverse engineer anything, Reimagine everything\. RE anything from app behavior down to native binaries\. Discord: https://discord\.gg/reatools
-- [mattpocock/skills](https://github.com/mattpocock/skills) - 362589 stars - Skills for Real Engineers\. Straight from my \.agents directory\.
-- [affaan\-m/ECC](https://github.com/affaan-m/ECC) - 332314 stars - The agent harness performance optimization system\. Skills, instincts, memory, security, and research\-first development for Claude Code, Codex, Opencode, Cursor and beyond\.
-- [deepseek\-ai/deepseek\-harness](https://github.com/deepseek-ai/deepseek-harness) - 303060 stars - DeepSeek Harness: Everything is a Plugin\.
-- [multica\-ai/andrej\-karpathy\-skills](https://github.com/multica-ai/andrej-karpathy-skills) - 244162 stars - A single CLAUDE\.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls\.
-- [stablyai/orca](https://github.com/stablyai/orca) - 226451 stars - Orca lets you run a fleet of bots with your own subscription \(e\.g\. Claude Code, Grok, Agy, Codex\)\. Available on desktop, mobile and remote runtime\.
-- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) - 222762 stars - Makes your AI agent think like the laziest senior dev in the room\. The best code is the code you never wrote\.
-- [ultraworkers/claw\-code](https://github.com/ultraworkers/claw-code) - 194026 stars - An agent\-managed museum exhibit, built in Rust with Gajae\-Code / LazyCodex — developed and maintained with no human intervention\.
-- [Graphify\-Labs/graphify](https://github.com/Graphify-Labs/graphify) - 167228 stars - Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph\. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store\.
-- [VoltAgent/awesome\-design\-md](https://github.com/VoltAgent/awesome-design-md) - 149448 stars - A collection of DESIGN\.md files analysis by popular brand design systems\. Drop one into your project and let coding agents generate a matching UI\.
+- [axismanagerbay/Bodycam\-Cheat\-2026](https://github.com/axismanagerbay/Bodycam-Cheat-2026) - 71 stars - BODYCAM Cheat 2027 — Aimbot, ESP, Wallhack, Triggerbot, No Recoil, 2D Radar, Stream Proof\. EasyAntiCheat Bypass\. External\. Undetected\. Working 01 January 2027\.
+- [anomalyco/blood\-sound](https://github.com/anomalyco/blood-sound) - 59 stars - A code\-first sound studio written in Blood
+- [Maraco91/BloodSocket](https://github.com/Maraco91/BloodSocket) - 51 stars - One message\. 100,000 people\. 0\.35 seconds\. A Pusher\-compatible WebSocket server for Laravel and any other backend, written in Blood and C\.
 
 Learning candidate leaders:
-- morluto/rea
-- mattpocock/skills
-- affaan\-m/ECC
-- deepseek\-ai/deepseek\-harness
-- multica\-ai/andrej\-karpathy\-skills
+- anomalyco/blood\-sound
+- Maraco91/BloodSocket
 
 Pattern reasons:
-- Topic clustering is strong around claude\-code, ai\-agents, agent\-skills, which makes the value proposition easy to search and share\.
-- TypeScript leads the language mix, so examples and packaging should respect that ecosystem\.
-- AI and agent language is still a strong discovery hook when paired with a concrete workflow\.
-- Developer automation projects benefit from short setup, visible output, and repeatable commands\.
+- Topic clustering is strong around blood, laravel, pusher, which makes the value proposition easy to search and share\.
+- C leads the language mix, so examples and packaging should respect that ecosystem\.
+
+Risky repositories excluded from learning:
+- axismanagerbay/Bodycam\-Cheat\-2026: bypass
 
 Per-repository lessons:
-- morluto/rea
-  - Trust: high (100/100)
-  - Why popular: morluto/rea is likely gaining attention because it combines AI/agent positioning, TypeScript ecosystem fit, clear topic packaging\.
-  - Evidence: 517380 stars; 122289 forks corroborate reuse; MIT license; recent push activity
+- anomalyco/blood\-sound
+  - Trust: medium (74/100)
+  - Why popular: anomalyco/blood\-sound is likely gaining attention because it combines C ecosystem fit\.
+  - Evidence: 59 stars; 2 forks corroborate reuse; MIT license; 5 open issues; recent push activity
   - Emulate: Use a concrete one\-sentence value proposition\.; Keep license and reuse rights explicit\.; Show active maintenance through recent commits\.
   - Avoid: Avoid copying surface topics without reproducing the proof path\.
-- mattpocock/skills
-  - Trust: high (93/100)
-  - Why popular: mattpocock/skills is likely gaining attention because it combines Shell ecosystem fit\.
-  - Evidence: 362589 stars; 30659 forks corroborate reuse; MIT license; recent push activity
+- Maraco91/BloodSocket
+  - Trust: medium (61/100)
+  - Why popular: Maraco91/BloodSocket is likely gaining attention because it combines JavaScript ecosystem fit, clear topic packaging\.
+  - Evidence: 51 stars; 0 forks weakens social proof; MIT license; 0 open issues; recent push activity
   - Emulate: Use a concrete one\-sentence value proposition\.; Keep license and reuse rights explicit\.; Show active maintenance through recent commits\.
-  - Avoid: Avoid copying surface topics without reproducing the proof path\.
-- affaan\-m/ECC
-  - Trust: high (99/100)
-  - Why popular: affaan\-m/ECC is likely gaining attention because it combines AI/agent positioning, JavaScript ecosystem fit, clear topic packaging\.
-  - Evidence: 332314 stars; 48333 forks corroborate reuse; MIT license; recent push activity
-  - Emulate: Use a concrete one\-sentence value proposition\.; Keep license and reuse rights explicit\.; Show active maintenance through recent commits\.
-  - Avoid: Avoid copying surface topics without reproducing the proof path\.
-- deepseek\-ai/deepseek\-harness
-  - Trust: high (100/100)
-  - Why popular: deepseek\-ai/deepseek\-harness is likely gaining attention because it combines TypeScript ecosystem fit, clear topic packaging\.
-  - Evidence: 303060 stars; 38203 forks corroborate reuse; MIT license; 0 open issues; recent push activity
-  - Emulate: Use a concrete one\-sentence value proposition\.; Keep license and reuse rights explicit\.; Show active maintenance through recent commits\.
-  - Avoid: Avoid copying surface topics without reproducing the proof path\.
-- multica\-ai/andrej\-karpathy\-skills
-  - Trust: medium (69/100)
-  - Why popular: multica\-ai/andrej\-karpathy\-skills is likely gaining attention because it combines AI/agent positioning\.
-  - Evidence: 244162 stars; 24278 forks corroborate reuse; unclear license
-  - Emulate: Use a concrete one\-sentence value proposition\.; Show active maintenance through recent commits\.
   - Avoid: Avoid copying surface topics without reproducing the proof path\.
 
 Top languages:
-- TypeScript: 4
-- JavaScript: 2
-- Unknown: 2
-- Python: 2
-- Shell: 1
-- Rust: 1
+- C: 1
+- JavaScript: 1
 
 Top topics:
-- claude\-code: 6
-- ai\-agents: 6
-- agent\-skills: 3
-- mcp: 3
-- developer\-tools: 3
-- llm: 3
-- codex: 3
-- ai: 2
-- dsh\-plugin: 2
-- claude: 2
-- openclaw: 2
-- android: 1
+- blood: 1
+- laravel: 1
+- pusher: 1
+- realtime: 1
+- self\-hosted: 1
+- websocket: 1
 
 Description terms:
-- agent: 4
-- local: 2
-- app: 1
-- llm: 1
-- ai: 1
-- dev: 1
-- cli: 1
-- ui: 1
-- open: 1
+- No data yet.
 
 ## Builder Strategist
 
 ### Ship a one\-command demo loop
 
-- Rationale: topic:claude\-code \(6\) is the strongest analysis signal, so the first success path should make that value obvious\.
+- Rationale: topic:blood \(1\) is the strongest analysis signal, so the first success path should make that value obvious\.
 - Impact: high
 - Effort: medium
-- Signal: topic:claude\-code \(6\)
+- Signal: topic:blood \(1\)
 - Verification: A fresh clone can run the demo command and produce a report without secrets\.
 
 ### Publish daily trend evidence
 
-- Rationale: The roadmap should show how current topic:claude\-code \(6\) evidence changes recommendations over time\.
+- Rationale: The roadmap should show how current topic:blood \(1\) evidence changes recommendations over time\.
 - Impact: high
 - Effort: low
-- Signal: topic:claude\-code \(6\)
+- Signal: topic:blood \(1\)
 - Verification: A scheduled run updates a snapshot, star history, and daily brief\.
 
 ### Keep credentials optional and documented
@@ -123,30 +78,6 @@ Description terms:
 - Effort: low
 - Signal: operational\-safety
 - Verification: \.env\.local is ignored, \`\.env\.example\` is safe, and CI uses scoped tokens\.
-
-### Expose the agent decisions as machine\-readable JSON
-
-- Rationale: Agent\-oriented projects spread faster when downstream tools can reuse their decisions\.
-- Impact: medium
-- Effort: medium
-- Signal: topic:agent
-- Verification: The daily run writes both Markdown and JSON decision artifacts\.
-
-### Tighten the CLI around repeatable maintainer workflows
-
-- Rationale: Developer\-tool projects win when routine jobs become short, memorable commands\.
-- Impact: medium
-- Effort: medium
-- Signal: topic:automation
-- Verification: Collect, monitor, analyze, and orchestrate commands have examples and tests\.
-
-### Add a local insight view for trend comparisons
-
-- Rationale: Data and UI signals point to users wanting inspectable local output, not only a generated brief\.
-- Impact: medium
-- Effort: medium
-- Signal: topic:data\-ui
-- Verification: The report data can be opened locally and compared across at least two snapshots\.
 
 ### Create a public progress loop for Xiao\-rx/agent\-workbench
 
@@ -166,7 +97,7 @@ Description terms:
 
 ## Review Guardian
 
-- LOW: Backlog has testable gates - Every proposed item includes a verification statement and can be reviewed before release\.
+- MEDIUM: Trend data contains risky repositories - 1 repository entries look like piracy, credential abuse, or spam magnets and should not be used as product inspiration\.
 
 ## Target Repository Signal
 
@@ -174,7 +105,7 @@ Description terms:
 - Stars: 0
 - Forks: 0
 - Open issues: 0
-- Sampled at: 2026\-12\-31T03:47:54Z
+- Sampled at: 2027\-01\-01T03:55:33Z
 
 ## Feedback Loop Evidence
 
@@ -186,7 +117,7 @@ Description terms:
 - Repository: Xiao\-rx/agent\-workbench
 - Current stars: 0
 - Star delta in local history: 0
-- Samples seen: 274
+- Samples seen: 275
 - Recommendation: Commit small, explainable improvements and watch the next star sample for response\.
 
 Git status:

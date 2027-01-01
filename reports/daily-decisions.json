@@ -1,25 +1,30 @@
 {
   "analysis": {
-    "headline": "12 learning candidates analyzed since 2026-01-01; 0 risky repositories excluded; top signal is topic:claude-code.",
+    "headline": "2 learning candidates analyzed since 2027-01-01; 1 risky repositories excluded; top signal is topic:blood.",
     "leading_repositories": [
-      "morluto/rea",
-      "mattpocock/skills",
-      "affaan-m/ECC",
-      "deepseek-ai/deepseek-harness",
-      "multica-ai/andrej-karpathy-skills"
+      "anomalyco/blood-sound",
+      "Maraco91/BloodSocket"
     ],
-    "excluded_repositories": [],
+    "excluded_repositories": [
+      [
+        "axismanagerbay/Bodycam-Cheat-2026",
+        [
+          "bypass"
+        ]
+      ]
+    ],
     "watched_repositories": [],
     "repo_lessons": [
       {
-        "full_name": "morluto/rea",
-        "trust_score": 100,
-        "trust_level": "high",
-        "adoption_hypothesis": "morluto/rea is likely gaining attention because it combines AI/agent positioning, TypeScript ecosystem fit, clear topic packaging.",
+        "full_name": "anomalyco/blood-sound",
+        "trust_score": 74,
+        "trust_level": "medium",
+        "adoption_hypothesis": "anomalyco/blood-sound is likely gaining attention because it combines C ecosystem fit.",
         "evidence": [
-          "517380 stars",
-          "122289 forks corroborate reuse",
+          "59 stars",
+          "2 forks corroborate reuse",
           "MIT license",
+          "5 open issues",
           "recent push activity"
         ],
         "emulate": [
@@ -32,53 +37,13 @@
         ]
       },
       {
-        "full_name": "mattpocock/skills",
-        "trust_score": 93,
-        "trust_level": "high",
-        "adoption_hypothesis": "mattpocock/skills is likely gaining attention because it combines Shell ecosystem fit.",
+        "full_name": "Maraco91/BloodSocket",
+        "trust_score": 61,
+        "trust_level": "medium",
+        "adoption_hypothesis": "Maraco91/BloodSocket is likely gaining attention because it combines JavaScript ecosystem fit, clear topic packaging.",
         "evidence": [
-          "362589 stars",
-          "30659 forks corroborate reuse",
-          "MIT license",
-          "recent push activity"
-        ],
-        "emulate": [
-          "Use a concrete one-sentence value proposition.",
-          "Keep license and reuse rights explicit.",
-          "Show active maintenance through recent commits."
-        ],
-        "avoid": [
-          "Avoid copying surface topics without reproducing the proof path."
-        ]
-      },
-      {
-        "full_name": "affaan-m/ECC",
-        "trust_score": 99,
-        "trust_level": "high",
-        "adoption_hypothesis": "affaan-m/ECC is likely gaining attention because it combines AI/agent positioning, JavaScript ecosystem fit, clear topic packaging.",
-        "evidence": [
-          "332314 stars",
-          "48333 forks corroborate reuse",
-          "MIT license",
-          "recent push activity"
-        ],
-        "emulate": [
-          "Use a concrete one-sentence value proposition.",
-          "Keep license and reuse rights explicit.",
-          "Show active maintenance through recent commits."
-        ],
-        "avoid": [
-          "Avoid copying surface topics without reproducing the proof path."
-        ]
-      },
-      {
-        "full_name": "deepseek-ai/deepseek-harness",
-        "trust_score": 100,
-        "trust_level": "high",
-        "adoption_hypothesis": "deepseek-ai/deepseek-harness is likely gaining attention because it combines TypeScript ecosystem fit, clear topic packaging.",
-        "evidence": [
-          "303060 stars",
-          "38203 forks corroborate reuse",
+          "51 stars",
+          "0 forks weakens social proof",
           "MIT license",
           "0 open issues",
           "recent push activity"
@@ -91,163 +56,66 @@
         "avoid": [
           "Avoid copying surface topics without reproducing the proof path."
         ]
-      },
-      {
-        "full_name": "multica-ai/andrej-karpathy-skills",
-        "trust_score": 69,
-        "trust_level": "medium",
-        "adoption_hypothesis": "multica-ai/andrej-karpathy-skills is likely gaining attention because it combines AI/agent positioning.",
-        "evidence": [
-          "244162 stars",
-          "24278 forks corroborate reuse",
-          "unclear license"
-        ],
-        "emulate": [
-          "Use a concrete one-sentence value proposition.",
-          "Show active maintenance through recent commits."
-        ],
-        "avoid": [
-          "Avoid copying surface topics without reproducing the proof path."
-        ]
       }
     ],
     "languages": [
       [
-        "TypeScript",
-        4
-      ],
-      [
-        "JavaScript",
-        2
-      ],
-      [
-        "Unknown",
-        2
-      ],
-      [
-        "Python",
-        2
-      ],
-      [
-        "Shell",
+        "C",
         1
       ],
       [
-        "Rust",
+        "JavaScript",
         1
       ]
     ],
     "topics": [
       [
-        "claude-code",
-        6
+        "blood",
+        1
       ],
       [
-        "ai-agents",
-        6
+        "laravel",
+        1
       ],
       [
-        "agent-skills",
-        3
+        "pusher",
+        1
       ],
       [
-        "mcp",
-        3
+        "realtime",
+        1
       ],
       [
-        "developer-tools",
-        3
+        "self-hosted",
+        1
       ],
       [
-        "llm",
-        3
-      ],
-      [
-        "codex",
-        3
-      ],
-      [
-        "ai",
-        2
-      ],
-      [
-        "dsh-plugin",
-        2
-      ],
-      [
-        "claude",
-        2
-      ],
-      [
-        "openclaw",
-        2
-      ],
-      [
-        "android",
+        "websocket",
         1
       ]
     ],
-    "description_terms": [
-      [
-        "agent",
-        4
-      ],
-      [
-        "local",
-        2
-      ],
-      [
-        "app",
-        1
-      ],
-      [
-        "llm",
-        1
-      ],
-      [
-        "ai",
-        1
-      ],
-      [
-        "dev",
-        1
-      ],
-      [
-        "cli",
-        1
-      ],
-      [
-        "ui",
-        1
-      ],
-      [
-        "open",
-        1
-      ]
-    ],
+    "description_terms": [],
     "reasons": [
-      "Topic clustering is strong around claude-code, ai-agents, agent-skills, which makes the value proposition easy to search and share.",
-      "TypeScript leads the language mix, so examples and packaging should respect that ecosystem.",
-      "AI and agent language is still a strong discovery hook when paired with a concrete workflow.",
-      "Developer automation projects benefit from short setup, visible output, and repeatable commands."
+      "Topic clustering is strong around blood, laravel, pusher, which makes the value proposition easy to search and share.",
+      "C leads the language mix, so examples and packaging should respect that ecosystem."
     ]
   },
   "backlog": [
     {
       "title": "Ship a one-command demo loop",
-      "rationale": "topic:claude-code (6) is the strongest analysis signal, so the first success path should make that value obvious.",
+      "rationale": "topic:blood (1) is the strongest analysis signal, so the first success path should make that value obvious.",
       "impact": "high",
       "effort": "medium",
       "verification": "A fresh clone can run the demo command and produce a report without secrets.",
-      "signal": "topic:claude-code (6)"
+      "signal": "topic:blood (1)"
     },
     {
       "title": "Publish daily trend evidence",
-      "rationale": "The roadmap should show how current topic:claude-code (6) evidence changes recommendations over time.",
+      "rationale": "The roadmap should show how current topic:blood (1) evidence changes recommendations over time.",
       "impact": "high",
       "effort": "low",
       "verification": "A scheduled run updates a snapshot, star history, and daily brief.",
-      "signal": "topic:claude-code (6)"
+      "signal": "topic:blood (1)"
     },
     {
       "title": "Keep credentials optional and documented",
@@ -256,30 +124,6 @@
       "effort": "low",
       "verification": ".env.local is ignored, `.env.example` is safe, and CI uses scoped tokens.",
       "signal": "operational-safety"
-    },
-    {
-      "title": "Expose the agent decisions as machine-readable JSON",
-      "rationale": "Agent-oriented projects spread faster when downstream tools can reuse their decisions.",
-      "impact": "medium",
-      "effort": "medium",
-      "verification": "The daily run writes both Markdown and JSON decision artifacts.",
-      "signal": "topic:agent"
-    },
-    {
-      "title": "Tighten the CLI around repeatable maintainer workflows",
-      "rationale": "Developer-tool projects win when routine jobs become short, memorable commands.",
-      "impact": "medium",
-      "effort": "medium",
-      "verification": "Collect, monitor, analyze, and orchestrate commands have examples and tests.",
-      "signal": "topic:automation"
-    },
-    {
-      "title": "Add a local insight view for trend comparisons",
-      "rationale": "Data and UI signals point to users wanting inspectable local output, not only a generated brief.",
-      "impact": "medium",
-      "effort": "medium",
-      "verification": "The report data can be opened locally and compared across at least two snapshots.",
-      "signal": "topic:data-ui"
     },
     {
       "title": "Create a public progress loop for Xiao-rx/agent-workbench",
@@ -292,16 +136,16 @@
   ],
   "review_findings": [
     {
-      "severity": "low",
-      "title": "Backlog has testable gates",
-      "detail": "Every proposed item includes a verification statement and can be reviewed before release."
+      "severity": "medium",
+      "title": "Trend data contains risky repositories",
+      "detail": "1 repository entries look like piracy, credential abuse, or spam magnets and should not be used as product inspiration."
     }
   ],
   "git_observation": {
     "repo": "Xiao-rx/agent-workbench",
     "current_stars": 0,
     "star_delta": 0,
-    "samples_seen": 274,
+    "samples_seen": 275,
     "git_status": "## main...origin/main\n M data/snapshots/trend-product-live.json\n M data/star_history/Xiao-rx__agent-workbench.jsonl",
     "recommendation": "Commit small, explainable improvements and watch the next star sample for response.",
     "recent_change": "Update daily trend brief",
