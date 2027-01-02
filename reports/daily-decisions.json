@@ -1,30 +1,64 @@
 {
   "analysis": {
-    "headline": "2 learning candidates analyzed since 2027-01-01; 1 risky repositories excluded; top signal is topic:blood.",
+    "headline": "12 learning candidates analyzed since 2027-01-01; 0 risky repositories excluded; top signal is topic:ai-agents.",
     "leading_repositories": [
-      "anomalyco/blood-sound",
-      "Maraco91/BloodSocket"
+      "Momentumicompact/Lossless-Scaling-Desktop",
+      "achimala/superdream",
+      "koalabrezo/ValEngine",
+      "7shdcd77cb-ship-it/awesome-free-ai-apis",
+      "anomalyco/blood-sound"
     ],
-    "excluded_repositories": [
-      [
-        "axismanagerbay/Bodycam-Cheat-2026",
-        [
-          "bypass"
-        ]
-      ]
-    ],
+    "excluded_repositories": [],
     "watched_repositories": [],
     "repo_lessons": [
       {
-        "full_name": "anomalyco/blood-sound",
-        "trust_score": 74,
+        "full_name": "Momentumicompact/Lossless-Scaling-Desktop",
+        "trust_score": 65,
         "trust_level": "medium",
-        "adoption_hypothesis": "anomalyco/blood-sound is likely gaining attention because it combines C ecosystem fit.",
+        "adoption_hypothesis": "Momentumicompact/Lossless-Scaling-Desktop is likely gaining attention because it combines HTML ecosystem fit, clear topic packaging.",
         "evidence": [
-          "59 stars",
-          "2 forks corroborate reuse",
-          "MIT license",
-          "5 open issues",
+          "1150 stars",
+          "0 forks weakens social proof",
+          "unclear license",
+          "0 open issues",
+          "recent push activity"
+        ],
+        "emulate": [
+          "Use a concrete one-sentence value proposition.",
+          "Show active maintenance through recent commits."
+        ],
+        "avoid": [
+          "Do not trust star spikes without fork or usage corroboration."
+        ]
+      },
+      {
+        "full_name": "achimala/superdream",
+        "trust_score": 83,
+        "trust_level": "high",
+        "adoption_hypothesis": "achimala/superdream is likely gaining attention because it combines Swift ecosystem fit.",
+        "evidence": [
+          "907 stars",
+          "231 forks corroborate reuse",
+          "unclear license",
+          "recent push activity"
+        ],
+        "emulate": [
+          "Use a concrete one-sentence value proposition.",
+          "Show active maintenance through recent commits."
+        ],
+        "avoid": [
+          "Avoid copying surface topics without reproducing the proof path."
+        ]
+      },
+      {
+        "full_name": "koalabrezo/ValEngine",
+        "trust_score": 96,
+        "trust_level": "high",
+        "adoption_hypothesis": "koalabrezo/ValEngine is likely gaining attention because it combines C++ ecosystem fit.",
+        "evidence": [
+          "824 stars",
+          "240 forks corroborate reuse",
+          "GPL-3.0 license",
           "recent push activity"
         ],
         "emulate": [
@@ -37,15 +71,35 @@
         ]
       },
       {
-        "full_name": "Maraco91/BloodSocket",
-        "trust_score": 61,
-        "trust_level": "medium",
-        "adoption_hypothesis": "Maraco91/BloodSocket is likely gaining attention because it combines JavaScript ecosystem fit, clear topic packaging.",
+        "full_name": "7shdcd77cb-ship-it/awesome-free-ai-apis",
+        "trust_score": 78,
+        "trust_level": "high",
+        "adoption_hypothesis": "7shdcd77cb-ship-it/awesome-free-ai-apis is likely gaining attention because it combines AI/agent positioning, Python ecosystem fit, clear topic packaging.",
         "evidence": [
-          "51 stars",
-          "0 forks weakens social proof",
+          "378 stars",
+          "7 forks corroborate reuse",
           "MIT license",
-          "0 open issues",
+          "2 open issues",
+          "recent push activity"
+        ],
+        "emulate": [
+          "Use a concrete one-sentence value proposition.",
+          "Keep license and reuse rights explicit.",
+          "Show active maintenance through recent commits."
+        ],
+        "avoid": [
+          "Avoid copying surface topics without reproducing the proof path."
+        ]
+      },
+      {
+        "full_name": "anomalyco/blood-sound",
+        "trust_score": 77,
+        "trust_level": "high",
+        "adoption_hypothesis": "anomalyco/blood-sound is likely gaining attention because it combines C ecosystem fit.",
+        "evidence": [
+          "376 stars",
+          "20 forks corroborate reuse",
+          "MIT license",
           "recent push activity"
         ],
         "emulate": [
@@ -60,62 +114,137 @@
     ],
     "languages": [
       [
+        "JavaScript",
+        3
+      ],
+      [
+        "Swift",
+        2
+      ],
+      [
         "C",
+        2
+      ],
+      [
+        "HTML",
         1
       ],
       [
-        "JavaScript",
+        "C++",
+        1
+      ],
+      [
+        "Python",
+        1
+      ],
+      [
+        "Unknown",
+        1
+      ],
+      [
+        "Go",
         1
       ]
     ],
     "topics": [
       [
-        "blood",
+        "ai-agents",
+        3
+      ],
+      [
+        "claude-code",
+        2
+      ],
+      [
+        "llm",
+        2
+      ],
+      [
+        "mcp",
+        2
+      ],
+      [
+        "open-source",
+        2
+      ],
+      [
+        "lossless-scal-download",
         1
       ],
       [
-        "laravel",
+        "lossless-scaling-3-dlss4-unl-2026",
         1
       ],
       [
-        "pusher",
+        "lossless-scaling-git-version",
         1
       ],
       [
-        "realtime",
+        "lossless-scaling-patched",
         1
       ],
       [
-        "self-hosted",
+        "awesome",
         1
       ],
       [
-        "websocket",
+        "awesome-list",
+        1
+      ],
+      [
+        "developer-tools",
         1
       ]
     ],
-    "description_terms": [],
+    "description_terms": [
+      [
+        "open",
+        3
+      ],
+      [
+        "ai",
+        3
+      ],
+      [
+        "dev",
+        1
+      ],
+      [
+        "app",
+        1
+      ],
+      [
+        "fast",
+        1
+      ],
+      [
+        "cli",
+        1
+      ]
+    ],
     "reasons": [
-      "Topic clustering is strong around blood, laravel, pusher, which makes the value proposition easy to search and share.",
-      "C leads the language mix, so examples and packaging should respect that ecosystem."
+      "Topic clustering is strong around ai-agents, claude-code, llm, which makes the value proposition easy to search and share.",
+      "JavaScript leads the language mix, so examples and packaging should respect that ecosystem.",
+      "AI and agent language is still a strong discovery hook when paired with a concrete workflow.",
+      "Developer automation projects benefit from short setup, visible output, and repeatable commands."
     ]
   },
   "backlog": [
     {
       "title": "Ship a one-command demo loop",
-      "rationale": "topic:blood (1) is the strongest analysis signal, so the first success path should make that value obvious.",
+      "rationale": "topic:ai-agents (3) is the strongest analysis signal, so the first success path should make that value obvious.",
       "impact": "high",
       "effort": "medium",
       "verification": "A fresh clone can run the demo command and produce a report without secrets.",
-      "signal": "topic:blood (1)"
+      "signal": "topic:ai-agents (3)"
     },
     {
       "title": "Publish daily trend evidence",
-      "rationale": "The roadmap should show how current topic:blood (1) evidence changes recommendations over time.",
+      "rationale": "The roadmap should show how current topic:ai-agents (3) evidence changes recommendations over time.",
       "impact": "high",
       "effort": "low",
       "verification": "A scheduled run updates a snapshot, star history, and daily brief.",
-      "signal": "topic:blood (1)"
+      "signal": "topic:ai-agents (3)"
     },
     {
       "title": "Keep credentials optional and documented",
@@ -124,6 +253,30 @@
       "effort": "low",
       "verification": ".env.local is ignored, `.env.example` is safe, and CI uses scoped tokens.",
       "signal": "operational-safety"
+    },
+    {
+      "title": "Expose the agent decisions as machine-readable JSON",
+      "rationale": "Agent-oriented projects spread faster when downstream tools can reuse their decisions.",
+      "impact": "medium",
+      "effort": "medium",
+      "verification": "The daily run writes both Markdown and JSON decision artifacts.",
+      "signal": "topic:agent"
+    },
+    {
+      "title": "Tighten the CLI around repeatable maintainer workflows",
+      "rationale": "Developer-tool projects win when routine jobs become short, memorable commands.",
+      "impact": "medium",
+      "effort": "medium",
+      "verification": "Collect, monitor, analyze, and orchestrate commands have examples and tests.",
+      "signal": "topic:automation"
+    },
+    {
+      "title": "Add a local insight view for trend comparisons",
+      "rationale": "Data and UI signals point to users wanting inspectable local output, not only a generated brief.",
+      "impact": "medium",
+      "effort": "medium",
+      "verification": "The report data can be opened locally and compared across at least two snapshots.",
+      "signal": "topic:data-ui"
     },
     {
       "title": "Create a public progress loop for Xiao-rx/agent-workbench",
@@ -136,16 +289,16 @@
   ],
   "review_findings": [
     {
-      "severity": "medium",
-      "title": "Trend data contains risky repositories",
-      "detail": "1 repository entries look like piracy, credential abuse, or spam magnets and should not be used as product inspiration."
+      "severity": "low",
+      "title": "Backlog has testable gates",
+      "detail": "Every proposed item includes a verification statement and can be reviewed before release."
     }
   ],
   "git_observation": {
     "repo": "Xiao-rx/agent-workbench",
     "current_stars": 0,
     "star_delta": 0,
-    "samples_seen": 275,
+    "samples_seen": 276,
     "git_status": "## main...origin/main\n M data/snapshots/trend-product-live.json\n M data/star_history/Xiao-rx__agent-workbench.jsonl",
     "recommendation": "Commit small, explainable improvements and watch the next star sample for response.",
     "recent_change": "Update daily trend brief",
